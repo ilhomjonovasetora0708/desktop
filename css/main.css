@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+.wrapper-container{
+    max-width:1360px ;
+    margin: 0 auto;
+    padding: 10px;
+
+}
+.wrapper-menus{
+    display: flex;
+    gap: 300px;
+    margin-left: 500px;
+}
+.wrapper{
+    background-color: #939878;
+}
+.wrapper-item{
+    color: white;
+    margin-right: 100px;
+}
+.container{
+    max-width: 1260px;
+    margin: 0 auto;
+}
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.menus{
+    display: flex;
+    gap: 50px;
+}
+.Cart{
+   width: 100px;
+   height: 42px;
+   box-shadow: 0px 2px 4px 0px #00000014;
+   border: none;
+   background-color: white;
+   border-radius: 6px;
+}
+.Cart a{
+    color: black;
+}
+.Find{
+   width: 159px;
+   height: 42px;
+   border: none; 
+   background-color: #CF6F49;
+   border-radius: 6px;
+   margin-left: 50px;
+}
+.Find a{
+    color: white;
+}
+.header{
+    padding: 20px;
+}
+.menus li a{
+    color: black;
+}
+.two-btn{
+    display: flex;
+    align-items: center;
+   
+}
+.input{
+    border: none;
+    font-size: 20px;
+    color: #65665C;
+}
+.input-box{
+    width: 310px;
+    height: 48px;    
+}
+.find-btn{
+    width: 171px;
+    height: 29px;
+    background-color: #E7E8E3;
+    border-radius: 32px;
+    border: none; 
+    ma 
+}   font-size: 56px;
+   line-height: 67px; 
+   font-family:sans-serif;
+   margin-top: 21px;
+   
+
+}
+.desc{
+   font-size: 20px;
+   line-height: 30px;
+   width: 503px;
+   height: 90px;
+   color: #65665C;
+   margin-top:21px ;
+
+}
+.input-box{
+   width: 310px;
+   height: 48px;
+   border-radius: 6px;
+   box-shadow: 0px 2px 4px 0px #00000014;
+   background-color:#FFFFFF;
+   color:#65665C ;
+   padding: 10px;
+   
+}
+.input{
+    margin-left: 10px;
+}
+.btn-pro{
+   width: 154px;
+   height: 50px;
+   border-radius: 6px;
+   border: none;
+   background-color: #CF6F49;
+   color: #FFFFFF; 
+   font-family: sans-serif;
+   line-height: 30px;
+   margin-left: 20px;
+   margin-right: 50px;
+}
+.sec-one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sec-one-div{
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+}
+.images{
+    width: 720px;
+    height: 686px;
+
+}
+.left{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
